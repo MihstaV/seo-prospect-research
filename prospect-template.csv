@@ -1,0 +1,4 @@
+domain,candidate_page,topic,audience_market,dr,est_organic_traffic,traffic_trend_6m,topical_relevance_1_5,audience_fit_1_5,editorial_quality_1_5,outbound_link_pattern,sponsored_label_policy,price_usd,decision,reason,contact,first_pitch_date,follow_up_date,live_url,link_target,link_attributes,indexed_checked_date
+parentfield.example,/guides/outdoor-play,parenting,US,34,8400,stable,5,5,4,natural (cites research),none seen,,pitch,Relevant U.S. audience; recent guides cite original research,editor@parentfield.example,2026-11-02,2026-11-09,,,,
+weekendeditor.example,/family/weekend-ideas,lifestyle,unclear (US/UK mix),52,18200,growing,4,3,4,natural,marked as partner,150,review,Good editorial fit but primary audience market is unclear,,,,,,,
+anytopic.example,/blog/,mixed,global,68,32000,falling,1,1,2,many unrelated outbound links,none,60,skip,High metrics but unrelated topics and indiscriminate outbound links,,,,,,,
